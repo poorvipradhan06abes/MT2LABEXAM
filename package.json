@@ -1,16 +1,13 @@
 {
-  "name": "mt-labexam-2",
+  "name": "mt2-labexam",
   "version": "1.0.0",
-  "description": "",
-  "main": "express.js",
+  "description": "Hotel Room Booking Application using Node.js, Express.js and MongoDB",
+  "type": "module",
+  "main": "expressApp.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node expressApp.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.1.0"
   }
 }
